@@ -9,9 +9,14 @@
 
 ---
 
-## 📥 Download the Dashboard
+## 🔗 Live Dashboard
+**[View the Power BI Dashboard →](https://app.powerbi.com/links/BxBc7Vm1_E?ctid=27797b60-dfe9-4de0-abbf-4563eaf93996&pbi_source=linkShare)**
 
-Download `Menopause_Project_Dashboard.pbix` from this repo and open it in the free [Power BI Desktop](https://powerbi.microsoft.com/en-us/desktop/) app to explore the full interactive dashboard.
+---
+
+## 📥 Also Available to Download
+
+Download `Menopause_Project_Dashboard.pbix` from this repo and open it in the free [Power BI Desktop](https://powerbi.microsoft.com/en-us/desktop/) app to explore the full interactive dashboard offline.
 
 Download `Menopause_Project_Dashboard.xlsx` to explore the underlying data, sources, and embedded charts.
 
